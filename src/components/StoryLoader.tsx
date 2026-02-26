@@ -1,10 +1,9 @@
-import { useState, useEffect, use } from "react";
+import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import axios from "axios";
 import LoadingStatus from "./LoadingStatus";
 import StoryGame from "./StoryGame";
-
-const API_BASE_URL: string = "/api";
+import API_BASE_URL from "../utils/api_base_url";
 
 const StoryLoader = () => {
     const { id } = useParams();
